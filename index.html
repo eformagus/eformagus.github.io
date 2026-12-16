@@ -247,7 +247,7 @@
           <!-- Category Filter Buttons -->
           <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter projects by discipline">
             <button type="button" data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-lg font-mono text-xs font-medium bg-sky-600 text-white dark:bg-[#38bdf8] dark:text-[#0b0f17] transition">
-              All (7)
+              All (8)
             </button>
             <button type="button" data-filter="Aerospace &amp; Propulsion" class="filter-btn px-3.5 py-1.5 rounded-lg font-mono text-xs font-medium bg-white dark:bg-[#121826] border border-slate-300 dark:border-[#1e293b] text-slate-700 dark:text-[#94a3b8] hover:border-sky-500/50 transition">
               Aerospace &amp; Propulsion
@@ -451,6 +451,8 @@
             <div class="flex flex-wrap gap-2">
               <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">ESP32</span>
               <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">Arduino</span>
+              <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">Raspberry Pi</span>
+              <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">LoRa Radio</span>
               <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">Load Cells</span>
               <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">ADCs (ADS1256)</span>
               <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">Magnetometers</span>
@@ -823,6 +825,34 @@
         `
       },
       {
+        id: 'wireless-launch-pad',
+        title: 'Wireless Launch Pad',
+        category: 'Aerospace & Propulsion',
+        date: 'Jul 2025',
+        role: 'Mechanical & Avionics System Build',
+        metricBadge: 'Raspberry Pi 3 • LoRa',
+        summary: 'Designed, built, and tested a wireless rocket launch system using a Raspberry Pi 3 and LoRa radio communication, enabling remote ignition with safety interlocks and extended operator stand-off distance.',
+        details: [
+          'Designed the structural geometry of the launch pad and manufactured the physical stand assembly to house ignition electronics and power distribution.',
+          'Integrated a Raspberry Pi 3, LoRa long-range radio transceivers, relay switching modules, and voltage regulation for reliable wireless communication.',
+          'Implemented two-way command and telemetry between a laptop GUI and the launch pad, incorporating physical and software safety interlocks for remote ignition.'
+        ],
+        tags: ['Raspberry Pi 3', 'LoRa Radio', 'Laptop GUI', 'Safety Interlocks', 'Fabrication'],
+        imageUrl: './WirelessLaunchPad.jpg',
+        secondaryImage: null,
+        reportUrl: null,
+        blueprintSvg: `
+          <svg viewBox="0 0 320 140" class="w-full h-full stroke-sky-500/80 dark:stroke-[#38bdf8]" fill="none" stroke-width="1.5">
+            <ellipse cx="160" cy="36" rx="75" ry="12" />
+            <line x1="100" y1="42" x2="100" y2="108" />
+            <line x1="220" y1="42" x2="220" y2="108" />
+            <rect x="148" y="48" width="24" height="58" class="stroke-amber-500" />
+            <path d="M55,55 Q75,40 95,55" class="stroke-amber-500" stroke-dasharray="3 2" />
+            <text x="160" y="128" text-anchor="middle" class="fill-slate-400 stroke-none font-mono text-[9px]">FIG 07. WIRELESS LORA LAUNCH PAD</text>
+          </svg>
+        `
+      },
+      {
         id: 'tsunami-scratch-rocket',
         title: 'Tsunami — Scratch-Built Model Rocket',
         category: 'Aerospace & Propulsion',
@@ -845,7 +875,7 @@
             <polygon points="205,52 238,34 242,52" class="stroke-amber-500" />
             <polygon points="205,78 238,96 242,78" class="stroke-amber-500" />
             <circle cx="155" cy="65" r="4" class="stroke-amber-500" />
-            <text x="160" y="128" text-anchor="middle" class="fill-slate-400 stroke-none font-mono text-[9px]">FIG 07. TSUNAMI SCRATCH AIRFRAME</text>
+            <text x="160" y="128" text-anchor="middle" class="fill-slate-400 stroke-none font-mono text-[9px]">FIG 08. TSUNAMI SCRATCH AIRFRAME</text>
           </svg>
         `
       }
