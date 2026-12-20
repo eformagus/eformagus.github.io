@@ -363,7 +363,7 @@
               <ul class="space-y-2 text-sm text-slate-600 dark:text-[#94a3b8] list-disc list-inside leading-relaxed">
                 <li>Co-lead the mechanical Launch subassembly, overseeing launch system development and coordinating mechanical interfaces with the Track and Ride Vehicle subteams.</li>
                 <li>Designed a spring-loaded, underside friction-wheel launch mechanism in SolidWorks incorporating adjustable wheel engagement, constrained vertical travel, and modular mounting.</li>
-                <li>Performed engineering calculations and component evaluations to establish wheel torque, angular acceleration, spring preload, normal force, and traction requirements for target launch speeds.</li>
+                <li>Modeled launch dynamics and motor limits via engineering calculations and a 3-stage Simulink PID simulation with linear torque-speed droop (0.144 N·m stall, 5800 RPM no-load); automated v² &prop; x stage handoffs and v² saturation clamps to verify smooth tracking up to 3.5 m/s and identify the ~3.8 m/s exit ceiling over a 0.30 m contact zone.</li>
               </ul>
             </div>
           </div>
@@ -704,18 +704,23 @@
         category: 'Robotics & Mechanisms',
         date: 'Oct 2026 – Present',
         role: 'Subassembly Lead (Mechanical) • TEA Ride Engineering',
-        metricBadge: 'Spring-Loaded Traction Drive',
-        summary: 'Co-leading the mechanical Launch subassembly for the Themed Entertainment Association (TEA) Ride Engineering Competition, designing a modular underside friction-wheel launcher.',
+        metricBadge: 'Simulink PID • ~3.8 m/s Ceiling',
+        summary: 'Co-leading the mechanical Launch subassembly for the Themed Entertainment Association (TEA) Ride Engineering Competition—combining a spring-loaded underside friction-wheel launcher with a 3-stage Simulink PID model.',
         details: [
           'Designed a spring-loaded, underside friction-wheel launch mechanism in SolidWorks incorporating adjustable wheel engagement, constrained vertical travel, and modular mounting.',
           'Coordinated mechanical interfaces and envelope clearances across the Track and Ride Vehicle subteams.',
-          'Performed engineering calculations to establish wheel torque, angular acceleration, spring preload, normal force, and traction requirements to achieve target launch velocities.'
+          'Modeled launch dynamics and motor limits via engineering calculations and a 3-stage Simulink PID simulation with linear torque-speed droop (0.144 N·m stall, 5800 RPM no-load) over a 0.30 m contact zone.',
+          'Automated proportional-square (v² ∝ x) stage handoffs and v² saturation clamping to prevent domain errors, verifying smooth closed-loop tracking up to 3.5 m/s and identifying the ~3.8 m/s exit ceiling.'
         ],
-        tags: ['SolidWorks', 'Mechanism Design', 'Kinematics & Dynamics', 'TEA Competition'],
+        tags: ['SolidWorks', 'Simulink', 'PID Control', 'Motor Dynamics', 'TEA Competition'],
         imageUrl: './Friction_Wheel.png',
         secondaryImage: {
           url: './FrictionWheelAnalysis.png',
           caption: 'First-Principles Free-Body Diagram, Preload & No-Slip Traction Sizing'
+        },
+        tertiaryImage: {
+          url: './SimulinkLaunchPlot.png',
+          caption: '3-Stage Simulink PID Tracking Validation (3.5 m/s Exit Velocity over 0.30 m)'
         },
         reportUrl: null,
         blueprintSvg: `
@@ -1076,6 +1081,17 @@
               </h4>
               <div class="w-full rounded-xl overflow-hidden bg-white border border-slate-300 dark:border-[#1e293b] flex items-center justify-center">
                 <img src="${project.secondaryImage.url}" alt="${project.secondaryImage.caption}" class="w-full max-h-[340px] object-contain" />
+              </div>
+            </div>
+          ` : ''}
+
+          ${project.tertiaryImage ? `
+            <div class="pt-4 border-t border-slate-200 dark:border-[#1e293b]">
+              <h4 class="font-mono text-xs uppercase tracking-wider text-slate-500 dark:text-[#94a3b8] mb-2.5">
+                ${project.tertiaryImage.caption}
+              </h4>
+              <div class="w-full rounded-xl overflow-hidden bg-white border border-slate-300 dark:border-[#1e293b] flex items-center justify-center">
+                <img src="${project.tertiaryImage.url}" alt="${project.tertiaryImage.caption}" class="w-full max-h-[340px] object-contain" />
               </div>
             </div>
           ` : ''}
