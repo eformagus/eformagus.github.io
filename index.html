@@ -211,8 +211,8 @@
 
             <div class="p-4 rounded-xl bg-white dark:bg-[#121826] border border-slate-200 dark:border-[#1e293b]">
               <div class="font-mono text-xs uppercase tracking-wider text-slate-500 dark:text-[#94a3b8] mb-1">Certifications</div>
-              <div class="font-mono text-lg sm:text-xl font-bold text-amber-600 dark:text-[#f59e0b]">CSWP &amp; Sim Pro</div>
-              <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Dassault Systèmes</div>
+              <div class="font-mono text-lg sm:text-xl font-bold text-amber-600 dark:text-[#f59e0b]">CSWP &bull; Sim Pro &bull; Ansys</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Dassault Systèmes &amp; Ansys</div>
             </div>
 
             <div class="p-4 rounded-xl bg-white dark:bg-[#121826] border border-slate-200 dark:border-[#1e293b]">
@@ -433,45 +433,83 @@
           </h2>
         </div>
 
-        <!-- Industry Certifications Highlight Row -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+        <!-- Industry Certifications Highlight Row (Clickable PDF Viewer Cards) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
           <!-- CSWP Card -->
-          <div class="p-6 rounded-2xl bg-white dark:bg-[#121826] border border-amber-500/40 shadow-sm flex items-start gap-4">
-            <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center shrink-0 text-amber-600 dark:text-[#f59e0b]">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
-              </svg>
-            </div>
-            <div>
-              <div class="font-mono text-xs uppercase tracking-wider text-amber-600 dark:text-[#f59e0b] mb-1">
-                Verified Industry Certification
+          <div data-cert-id="cswp" class="cad-card cert-card cursor-pointer group p-6 rounded-2xl bg-white dark:bg-[#121826] border border-amber-500/40 hover:border-amber-400 shadow-sm flex flex-col justify-between gap-4">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center shrink-0 text-amber-600 dark:text-[#f59e0b]">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                </svg>
               </div>
-              <h3 class="text-lg font-bold text-slate-900 dark:text-[#f8fafc]">
-                SOLIDWORKS Design Professional (CSWP)
-              </h3>
-              <p class="text-sm text-slate-600 dark:text-[#94a3b8] mt-1">
-                Dassault Systèmes • Parametric part modeling, complex multi-body assemblies, configurations, and design tables.
-              </p>
+              <div>
+                <div class="font-mono text-xs uppercase tracking-wider text-amber-600 dark:text-[#f59e0b] mb-1">
+                  Verified Industry Certification
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-[#f8fafc] group-hover:text-amber-500 transition">
+                  SOLIDWORKS Design Professional (CSWP)
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-[#94a3b8] mt-1">
+                  Dassault Systèmes • Parametric part modeling, complex multi-body assemblies, configurations, and design tables.
+                </p>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-[#1e293b] text-xs font-mono font-semibold text-amber-600 dark:text-[#f59e0b]">
+              <span>View Certificate PDF</span>
+              <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
             </div>
           </div>
 
           <!-- Simulation Professional Card -->
-          <div class="p-6 rounded-2xl bg-white dark:bg-[#121826] border border-sky-500/40 shadow-sm flex items-start gap-4">
-            <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-500/30 flex items-center justify-center shrink-0 text-sky-600 dark:text-[#38bdf8]">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
-              </svg>
-            </div>
-            <div>
-              <div class="font-mono text-xs uppercase tracking-wider text-sky-600 dark:text-[#38bdf8] mb-1">
-                Verified Industry Certification
+          <div data-cert-id="sim-pro" class="cad-card cert-card cursor-pointer group p-6 rounded-2xl bg-white dark:bg-[#121826] border border-sky-500/40 hover:border-sky-400 shadow-sm flex flex-col justify-between gap-4">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-500/30 flex items-center justify-center shrink-0 text-sky-600 dark:text-[#38bdf8]">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                </svg>
               </div>
-              <h3 class="text-lg font-bold text-slate-900 dark:text-[#f8fafc]">
-                SOLIDWORKS Simulation Professional
-              </h3>
-              <p class="text-sm text-slate-600 dark:text-[#94a3b8] mt-1">
-                Dassault Systèmes • Finite Element Analysis (FEA), structural stress/strain validation, thermal analysis, and optimization.
-              </p>
+              <div>
+                <div class="font-mono text-xs uppercase tracking-wider text-sky-600 dark:text-[#38bdf8] mb-1">
+                  Verified Industry Certification
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-[#f8fafc] group-hover:text-sky-500 transition">
+                  SOLIDWORKS Simulation Professional
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-[#94a3b8] mt-1">
+                  Dassault Systèmes • Finite Element Analysis (FEA), structural stress/strain validation, thermal analysis, and optimization.
+                </p>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-[#1e293b] text-xs font-mono font-semibold text-sky-600 dark:text-[#38bdf8]">
+              <span>View Certificate PDF</span>
+              <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
+            </div>
+          </div>
+
+          <!-- Ansys Associate Certification Card -->
+          <div data-cert-id="ansys-stress" class="cad-card cert-card cursor-pointer group p-6 rounded-2xl bg-white dark:bg-[#121826] border border-amber-500/40 hover:border-amber-400 shadow-sm flex flex-col justify-between gap-4">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center shrink-0 text-amber-600 dark:text-[#f59e0b]">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <div>
+                <div class="font-mono text-xs uppercase tracking-wider text-amber-600 dark:text-[#f59e0b] mb-1">
+                  Verified Industry Certification
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-[#f8fafc] group-hover:text-amber-500 transition">
+                  Foundations in Stress Analysis using Ansys Mechanical
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-[#94a3b8] mt-1">
+                  Ansys (Associate) • Issued Dec 2026. Workbench workflows, meshing, boundary conditions, and linear structural FEA.
+                </p>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-[#1e293b] text-xs font-mono font-semibold text-amber-600 dark:text-[#f59e0b]">
+              <span>View Certificate PDF</span>
+              <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
             </div>
           </div>
         </div>
@@ -486,6 +524,7 @@
             <div class="flex flex-wrap gap-2">
               <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">SolidWorks</span>
               <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">SolidWorks Simulation</span>
+              <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">Ansys Mechanical</span>
               <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">FEA &amp; Thermal</span>
               <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">OpenRocket</span>
               <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">Engineering Drawings</span>
@@ -531,6 +570,7 @@
             <div class="flex flex-wrap gap-2">
               <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">MATLAB</span>
               <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">Simulink</span>
+              <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">Simscape</span>
               <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">Python</span>
               <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">Linear Regression</span>
               <span class="px-2.5 py-1 rounded-md font-mono text-xs bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b]">DAQ Calibration</span>
@@ -687,6 +727,23 @@
 
       <!-- Modal Dynamic Content -->
       <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       CERTIFICATION PDF VIEWER MODAL
+  ====================================================================== -->
+  <div id="cert-modal" class="fixed inset-0 z-50 items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm hidden">
+    <div class="relative w-full max-w-4xl max-h-[90vh] flex flex-col rounded-2xl bg-white dark:bg-[#121826] border border-slate-300 dark:border-[#1e293b] shadow-2xl p-6 sm:p-8">
+      <!-- Close Button -->
+      <button id="close-cert-modal-btn" type="button" aria-label="Close certificate viewer" class="absolute top-5 right-5 p-2 rounded-lg bg-slate-100 dark:bg-[#0b0f17] border border-slate-200 dark:border-[#1e293b] text-slate-600 dark:text-[#94a3b8] hover:text-sky-500 transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <!-- Cert Modal Dynamic Content -->
+      <div id="cert-modal-content" class="flex flex-col h-full"></div>
     </div>
   </div>
 
@@ -952,12 +1009,47 @@
       }
     ];
 
+    /**
+     * Structured Certification Dataset
+     * Drop your PDF files in the repository root and update `pdfUrl` to match exact filenames.
+     */
+    const CERTIFICATIONS = [
+      {
+        id: 'cswp',
+        title: 'SOLIDWORKS Design Professional (CSWP)',
+        issuer: 'Dassault Systèmes',
+        date: 'Verified Credential',
+        description: 'Parametric part modeling, complex multi-body assemblies, configurations, and design tables.',
+        pdfUrl: './CSWP_Certificate.pdf'
+      },
+      {
+        id: 'sim-pro',
+        title: 'SOLIDWORKS Simulation Professional',
+        issuer: 'Dassault Systèmes',
+        date: 'Verified Credential',
+        description: 'Finite Element Analysis (FEA), structural stress/strain validation, thermal analysis, and optimization.',
+        pdfUrl: './SOLIDWORKS_Simulation_Pro_Certificate.pdf'
+      },
+      {
+        id: 'ansys-stress',
+        title: 'Foundations in Stress Analysis using Ansys Mechanical',
+        issuer: 'Ansys (Associate Certification)',
+        date: 'Issued Dec 20, 2026',
+        description: 'Ansys Workbench workflows, meshing, boundary conditions, and linear structural stress analysis.',
+        pdfUrl: './Ansys Associate Certification - Foundations in Stress Analysis using Ansys Mechanical.pdf'
+      }
+    ];
+
     // DOM Elements
     const projectsGrid = document.getElementById('projects-grid');
     const filterButtons = document.querySelectorAll('.filter-btn');
     const projectModal = document.getElementById('project-modal');
     const modalContent = document.getElementById('modal-content');
     const closeModalBtn = document.getElementById('close-modal-btn');
+
+    const certModal = document.getElementById('cert-modal');
+    const certModalContent = document.getElementById('cert-modal-content');
+    const closeCertModalBtn = document.getElementById('close-cert-modal-btn');
 
     /**
      * Render Project Cards based on active category filter
@@ -1127,6 +1219,63 @@
       if (e.target === projectModal) closeProjectModal();
     });
 
+    /**
+     * Open Certification PDF Viewer Modal
+     */
+    function openCertModal(cert) {
+      certModalContent.innerHTML = `
+        <div class="font-mono text-xs uppercase tracking-wider text-sky-600 dark:text-[#38bdf8] mb-1">
+          ${cert.issuer} &bull; ${cert.date}
+        </div>
+        <h3 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-[#f8fafc] pr-10 mb-2">
+          ${cert.title}
+        </h3>
+        <p class="text-sm text-slate-600 dark:text-[#94a3b8] mb-5">
+          ${cert.description}
+        </p>
+
+        <!-- Embedded PDF Viewer -->
+        <div class="w-full h-[55vh] rounded-xl overflow-hidden bg-slate-100 dark:bg-[#0b0f17] border border-slate-300 dark:border-[#1e293b] mb-4">
+          <iframe src="${cert.pdfUrl}" class="w-full h-full" title="${cert.title} PDF"></iframe>
+        </div>
+
+        <!-- Direct Open / Download Fallback -->
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <span class="font-mono text-xs text-slate-500 dark:text-[#94a3b8]">
+            If the preview doesn't load in your browser, open the PDF directly.
+          </span>
+          <a href="${cert.pdfUrl}" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-semibold text-sm bg-sky-600 hover:bg-sky-500 dark:bg-[#38bdf8] dark:hover:bg-sky-300 text-white dark:text-[#0b0f17] transition shadow-sm">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+            <span>Open PDF in New Tab</span>
+          </a>
+        </div>
+      `;
+      certModal.classList.remove('hidden');
+      certModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCertModal() {
+      certModal.classList.add('hidden');
+      certModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('.cert-card').forEach(card => {
+      card.addEventListener('click', () => {
+        const cert = CERTIFICATIONS.find(c => c.id === card.dataset.certId);
+        if (cert) openCertModal(cert);
+      });
+    });
+
+    closeCertModalBtn.addEventListener('click', closeCertModal);
+    certModal.addEventListener('click', (e) => {
+      if (e.target === certModal) closeCertModal();
+    });
+
     // Filter Button Interactivity
     filterButtons.forEach(btn => {
       btn.addEventListener('click', () => {
@@ -1170,6 +1319,7 @@
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         closeProjectModal();
+        closeCertModal();
       }
     });
 
