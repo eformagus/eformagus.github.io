@@ -434,7 +434,7 @@
         </div>
 
         <!-- Industry Certifications Highlight Row (Clickable PDF Viewer Cards) -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
           <!-- CSWP Card -->
           <div data-cert-id="cswp" class="cad-card cert-card cursor-pointer group p-6 rounded-2xl bg-white dark:bg-[#121826] border border-amber-500/40 hover:border-amber-400 shadow-sm flex flex-col justify-between gap-4">
             <div class="flex items-start gap-4">
@@ -487,8 +487,8 @@
             </div>
           </div>
 
-          <!-- Ansys Associate Certification Card -->
-          <div data-cert-id="ansys-stress" class="cad-card cert-card cursor-pointer group p-6 rounded-2xl bg-white dark:bg-[#121826] border border-amber-500/40 hover:border-amber-400 shadow-sm flex flex-col justify-between gap-4">
+          <!-- Ansys Professional Certification Card (Replaces Foundations) -->
+          <div data-cert-id="ansys-linear-stress" class="cad-card cert-card cursor-pointer group p-6 rounded-2xl bg-white dark:bg-[#121826] border border-amber-500/40 hover:border-amber-400 shadow-sm flex flex-col justify-between gap-4">
             <div class="flex items-start gap-4">
               <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center shrink-0 text-amber-600 dark:text-[#f59e0b]">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -497,17 +497,43 @@
               </div>
               <div>
                 <div class="font-mono text-xs uppercase tracking-wider text-amber-600 dark:text-[#f59e0b] mb-1">
-                  Verified Industry Certification
+                  Verified Professional Certification
                 </div>
                 <h3 class="text-lg font-bold text-slate-900 dark:text-[#f8fafc] group-hover:text-amber-500 transition">
-                  Foundations in Stress Analysis using Ansys Mechanical
+                  Linear Stress Analysis in Ansys Mechanical
                 </h3>
                 <p class="text-sm text-slate-600 dark:text-[#94a3b8] mt-1">
-                  Ansys (Associate) • Issued Dec 2026. Workbench workflows, meshing, boundary conditions, and linear structural FEA.
+                  Ansys (Professional) • Issued Dec 21, 2026. Structural FEA, submodeling, cut-boundary mapping, and verification.
                 </p>
               </div>
             </div>
             <div class="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-[#1e293b] text-xs font-mono font-semibold text-amber-600 dark:text-[#f59e0b]">
+              <span>View Certificate PDF</span>
+              <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
+            </div>
+          </div>
+
+          <!-- Ansys Heat Transfer Associate Certification Card -->
+          <div data-cert-id="ansys-heat-transfer" class="cad-card cert-card cursor-pointer group p-6 rounded-2xl bg-white dark:bg-[#121826] border border-sky-500/40 hover:border-sky-400 shadow-sm flex flex-col justify-between gap-4">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-500/30 flex items-center justify-center shrink-0 text-sky-600 dark:text-[#38bdf8]">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z" />
+                </svg>
+              </div>
+              <div>
+                <div class="font-mono text-xs uppercase tracking-wider text-sky-600 dark:text-[#38bdf8] mb-1">
+                  Verified Associate Certification
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-[#f8fafc] group-hover:text-sky-500 transition">
+                  Foundations of Heat Transfer using Ansys Mechanical
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-[#94a3b8] mt-1">
+                  Ansys (Associate) • Issued Dec 22, 2026. Conduction, convection, thermal boundary conditions, and post-processing.
+                </p>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-[#1e293b] text-xs font-mono font-semibold text-sky-600 dark:text-[#38bdf8]">
               <span>View Certificate PDF</span>
               <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
             </div>
@@ -1031,12 +1057,20 @@
         pdfUrl: './SOLIDWORKS_Simulation_Pro_Certificate.pdf'
       },
       {
-        id: 'ansys-stress',
-        title: 'Foundations in Stress Analysis using Ansys Mechanical',
+        id: 'ansys-linear-stress',
+        title: 'Linear Stress Analysis in Ansys Mechanical',
+        issuer: 'Ansys (Professional Certification)',
+        date: 'Issued Dec 21, 2026',
+        description: 'Ansys Workbench workflows, meshing, boundary conditions, submodeling, and linear structural stress analysis.',
+        pdfUrl: './Ansys Professional Certification - Linear Stress Analysis in Ansys Mechanical.pdf'
+      },
+      {
+        id: 'ansys-heat-transfer',
+        title: 'Foundations of Heat Transfer using Ansys Mechanical',
         issuer: 'Ansys (Associate Certification)',
-        date: 'Issued Dec 20, 2026',
-        description: 'Ansys Workbench workflows, meshing, boundary conditions, and linear structural stress analysis.',
-        pdfUrl: './Ansys Associate Certification - Foundations in Stress Analysis using Ansys Mechanical.pdf'
+        date: 'Issued Dec 22, 2026',
+        description: 'Thermal modeling, conduction and convection boundary conditions, and heat transfer verification in Ansys Mechanical.',
+        pdfUrl: './Ansys Associate Certification - Foundations of Heat Transfer using Ansys Mechanical.pdf'
       }
     ];
 
@@ -1329,3 +1363,4 @@
   </script>
 </body>
 </html>
+```[cite: 2, 3, 4]
